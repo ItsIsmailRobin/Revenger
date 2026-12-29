@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-<a href="https://ganss-official.vercel.app"><picture><source media="(max-width: 640px)" srcset="https://rev71.vercel.app/readme/art/ganss-phone.svg?v=ed187ea5"><source media="(min-width: 1296px)" srcset="https://rev71.vercel.app/readme/art/ganss.svg?v=c2cae7b4" width="846" height="344"><img align="top" src="https://rev71.vercel.app/readme/art/ganss.svg?v=c2cae7b4" width="100%" alt="GANSS Web Driver, a community mirror by Ismail Robin (Revenger) that sets up GANSS keyboards in the browser. Not affiliated with GANSS."></picture></a>
+<a href="https://ganss-official.vercel.app"><picture><source media="(max-width: 640px)" srcset="https://rev71.vercel.app/readme/art/ganss-phone.svg?v=8e11acb6"><source media="(min-width: 1296px)" srcset="https://rev71.vercel.app/readme/art/ganss.svg?v=23567bb9" width="846" height="344"><img align="top" src="https://rev71.vercel.app/readme/art/ganss.svg?v=23567bb9" width="100%" alt="GANSS Web Driver, a community mirror by Ismail Robin (Revenger) that sets up GANSS keyboards in the browser. Not affiliated with GANSS."></picture></a>
 </p>
 
 <p align="center">
