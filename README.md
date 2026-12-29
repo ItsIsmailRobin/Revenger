@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="https://hatkhoroch.vercel.app"><picture><source media="(max-width: 640px)" srcset="https://rev71.vercel.app/readme/art/hat-khoroch-phone.svg?v=4884917f"><source media="(min-width: 1296px)" srcset="https://rev71.vercel.app/readme/art/hat-khoroch.svg?v=3fc57146" width="846" height="344"><img align="top" src="https://rev71.vercel.app/readme/art/hat-khoroch.svg?v=3fc57146" width="100%" alt="Hat Khoroch, a free daily expense tracker in Bangla and English"></picture></a>
+<a href="https://hatkhoroch.vercel.app"><picture><source media="(max-width: 640px)" srcset="https://rev71.vercel.app/readme/art/hat-khoroch-phone.svg?v=7d5f34cf"><source media="(min-width: 1296px)" srcset="https://rev71.vercel.app/readme/art/hat-khoroch.svg?v=fa68c60f" width="846" height="344"><img align="top" src="https://rev71.vercel.app/readme/art/hat-khoroch.svg?v=fa68c60f" width="100%" alt="Hat Khoroch, a free daily expense tracker in Bangla and English"></picture></a>
 </p>
 
 <p align="center">
